@@ -4,14 +4,14 @@ A full-stack TODO application built with **FastAPI** (backend) and **React** (fr
 
 ## Features
 
-- ✅ **Task Management**: Create, read, update, and delete tasks
-- 🏷️ **Categories**: Organize tasks by categories
-- ⚡ **Redis Caching**: High-performance caching layer reduces database load
-- 🔄 **Auto-invalidation**: Smart cache invalidation on data modifications
-- 🐘 **PostgreSQL**: Persistent data storage
-- 📱 **REST API**: Clean and intuitive API endpoints
-- 🎨 **React Frontend**: Modern, responsive UI
-- 🔐 **CORS Support**: Secure cross-origin requests
+-  **Task Management**: Create, read, update, and delete tasks
+-  **Categories**: Organize tasks by categories
+-  **Redis Caching**: High-performance caching layer reduces database load
+-  **Auto-invalidation**: Smart cache invalidation on data modifications
+-  **PostgreSQL**: Persistent data storage
+-  **REST API**: Clean and intuitive API endpoints
+-  **React Frontend**: Modern, responsive UI
+-  **CORS Support**: Secure cross-origin requests
 
 ## Tech Stack
 
